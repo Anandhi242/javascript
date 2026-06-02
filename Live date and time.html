@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Date and Time</title>
+</head>
+<body>
+
+    <h2 id="datetime"></h2>
+
+    <script>
+        function showDateTime() {
+            let now = new Date();
+            let date = now.toLocaleDateString();
+            let time = now.toLocaleTimeString();
+            document.getElementById("datetime").innerHTML =
+                date + " " + time;
+        }
+        setInterval(showDateTime, 1000);
+        showDateTime(); 
+    </script>
+</body>
+</html>
+
+
+
+
+
